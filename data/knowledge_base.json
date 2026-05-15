@@ -1,0 +1,122 @@
+[
+  {
+    "id": "KB001",
+    "category": "billing",
+    "title": "How to Request a Refund",
+    "content": "Refunds are processed within 5-7 business days. To request a refund, contact support with your invoice number. Refunds are available within 30 days of the charge date. Subscription refunds are prorated for unused time. One-time charges are refunded in full if requested within 14 days."
+  },
+  {
+    "id": "KB002",
+    "category": "billing",
+    "title": "Understanding Your Invoice",
+    "content": "Invoices are emailed on your billing cycle date. You can download all invoices from Account > Billing > Invoice History. Each invoice includes a breakdown of charges, applicable taxes, and the payment method used. For billing questions, include your invoice number when contacting support."
+  },
+  {
+    "id": "KB003",
+    "category": "billing",
+    "title": "Changing Your Subscription Plan",
+    "content": "You can upgrade or downgrade your plan at any time from Account > Subscription. Upgrades take effect immediately and are prorated. Downgrades take effect at the end of the current billing cycle. Annual plans cannot be downgraded mid-cycle but can be cancelled."
+  },
+  {
+    "id": "KB004",
+    "category": "billing",
+    "title": "Duplicate or Unexpected Charges",
+    "content": "If you see a duplicate charge, it may be due to a failed payment retry. Check your bank statement - pending charges from failed attempts often appear temporarily. If the duplicate charge is confirmed, contact support with your invoice number and bank statement screenshot for immediate review."
+  },
+  {
+    "id": "KB005",
+    "category": "billing",
+    "title": "Cancelling Your Subscription",
+    "content": "To cancel, go to Account > Subscription > Cancel Plan. Your access continues until the end of the paid period. Data is retained for 90 days after cancellation. To pause instead of cancel, contact support - we offer a 30-day pause for qualifying accounts."
+  },
+  {
+    "id": "KB006",
+    "category": "technical",
+    "title": "API Rate Limits and How to Handle Them",
+    "content": "Our API enforces rate limits of 1,000 requests/minute on the standard plan and 10,000 on the enterprise plan. When you hit the limit, the API returns a 429 Too Many Requests response with a Retry-After header. Implement exponential backoff in your client. Contact support to request a temporary limit increase."
+  },
+  {
+    "id": "KB007",
+    "category": "technical",
+    "title": "Troubleshooting Login Errors",
+    "content": "If you cannot log in, first try a password reset via the login page. Clear your browser cache and cookies. Disable browser extensions temporarily. If using SSO, verify your identity provider configuration. For persistent login issues, try an incognito window and note the exact error message when contacting support."
+  },
+  {
+    "id": "KB008",
+    "category": "technical",
+    "title": "Integration Setup Guide",
+    "content": "Integrations are configured in Settings > Integrations. Each integration requires an API key and a webhook URL. Test your integration using the built-in connection test before going live. Supported integrations: Slack, HubSpot, Salesforce, Zapier, and webhooks. Documentation for each integration is available in our developer portal."
+  },
+  {
+    "id": "KB009",
+    "category": "technical",
+    "title": "Data Export and Backup",
+    "content": "Export your data from Settings > Data > Export. Exports are available in CSV and JSON formats. Large exports are emailed as a download link within 30 minutes. Automated backups run daily and are retained for 30 days. Enterprise plans include real-time backup and point-in-time restore."
+  },
+  {
+    "id": "KB010",
+    "category": "technical",
+    "title": "Webhook Configuration and Debugging",
+    "content": "Webhooks are configured in Settings > Developer > Webhooks. Each event type can have its own endpoint URL. Use the webhook log in the dashboard to inspect recent payloads and response codes. Failed webhooks are retried 3 times with exponential backoff. Verify your endpoint returns a 200 status code within 10 seconds."
+  },
+  {
+    "id": "KB011",
+    "category": "account",
+    "title": "Resetting Your Password",
+    "content": "Go to the login page and click 'Forgot Password'. Enter your email address to receive a reset link. Reset links expire after 30 minutes. If you don't receive the email, check your spam folder or verify the email address on file. Contact support if the issue persists - we can trigger a manual reset."
+  },
+  {
+    "id": "KB012",
+    "category": "account",
+    "title": "Setting Up Two-Factor Authentication (2FA)",
+    "content": "Enable 2FA in Account > Security > Two-Factor Authentication. We support authenticator apps (Google Authenticator, Authy) and SMS. Store your backup codes in a secure location. If you lose access to your 2FA device, use a backup code or contact support with identity verification to disable 2FA on your account."
+  },
+  {
+    "id": "KB013",
+    "category": "account",
+    "title": "Managing Team Members and Permissions",
+    "content": "Invite team members from Settings > Team > Invite. Available roles: Admin (full access), Editor (create and edit), and Viewer (read-only). Admins can change roles or remove members at any time. Seat limits depend on your plan. Upgrade to add more seats. Pending invites expire after 7 days."
+  },
+  {
+    "id": "KB014",
+    "category": "account",
+    "title": "Transferring Account Ownership",
+    "content": "Account ownership can be transferred by the current owner in Settings > Account > Transfer Ownership. The new owner must already be a team member. After transfer, the previous owner retains Admin access unless explicitly removed. Contact support if the current owner is no longer accessible."
+  },
+  {
+    "id": "KB015",
+    "category": "account",
+    "title": "GDPR and Data Deletion Requests",
+    "content": "To request deletion of your personal data, submit a request from Account > Privacy > Data Deletion or contact our privacy team. We process deletion requests within 30 days per GDPR requirements. Deletion removes all personal data from active systems. Anonymized aggregate data may be retained for analytics."
+  },
+  {
+    "id": "KB016",
+    "category": "general",
+    "title": "Getting Started Guide",
+    "content": "Welcome! Start by completing your profile in Account Settings, then invite your team. Explore our Quick Start tutorial in the Help Center. Connect your first integration in Settings > Integrations. For guided onboarding, book a 30-minute call with our onboarding team at support.example.com/onboarding."
+  },
+  {
+    "id": "KB017",
+    "category": "general",
+    "title": "Contacting Support and SLA Times",
+    "content": "Standard plan support is available via email with a 24-hour response time. Pro plan includes live chat (9am-6pm EST, Mon-Fri). Enterprise plan includes 24/7 phone support and a dedicated account manager. For critical outages, all plans can use the emergency support form for priority routing."
+  },
+  {
+    "id": "KB018",
+    "category": "technical",
+    "title": "Performance and Slow Loading Issues",
+    "content": "If the app loads slowly, first check our status page at status.example.com. Clear your browser cache. Disable unused integrations that may be making background requests. For API slowness, check if you are approaching rate limits. Contact support with your account ID and affected timestamp for server-side investigation."
+  },
+  {
+    "id": "KB019",
+    "category": "billing",
+    "title": "Payment Methods and Failed Payments",
+    "content": "We accept Visa, Mastercard, Amex, and ACH bank transfer. Update payment methods in Account > Billing > Payment Methods. Failed payments trigger an automatic retry after 3 and 7 days. After 3 failed attempts, your account is suspended. Reactivate by updating your payment method and paying the outstanding balance."
+  },
+  {
+    "id": "KB020",
+    "category": "general",
+    "title": "Feature Requests and Roadmap",
+    "content": "Submit feature requests at feedback.example.com. Upvote existing requests to help prioritize. Our public roadmap is available at roadmap.example.com and is updated monthly. We review top-voted requests each quarter. For enterprise customers, custom feature development is available - contact your account manager."
+  }
+]

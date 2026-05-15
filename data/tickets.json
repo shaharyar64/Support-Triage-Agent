@@ -1,0 +1,77 @@
+[
+  {
+    "id": "T001",
+    "label": "Angry Refund Demand",
+    "text": "I was charged TWICE this month and nobody has responded to my emails for 3 days. This is completely unacceptable. I want a full refund immediately or I'm disputing the charge with my bank. This is fraud."
+  },
+  {
+    "id": "T002",
+    "label": "Simple Password Reset",
+    "text": "Hi, I forgot my password and can't log in. Could you help me reset it? Thanks."
+  },
+  {
+    "id": "T003",
+    "label": "API Rate Limit Confusion",
+    "text": "We're getting 429 errors from your API when our service spikes. Our traffic is bursty — we're on the Pro plan. Is there a way to increase the limit temporarily or should we implement backoff?"
+  },
+  {
+    "id": "T004",
+    "label": "Team Permission Issue",
+    "text": "I added a new colleague to our workspace but they can only view things and can't edit anything. I set them as Editor but it doesn't seem to be working. Can you help?"
+  },
+  {
+    "id": "T005",
+    "label": "Cancelled but Still Charged",
+    "text": "I cancelled my subscription last month but I was still charged this month. I have the cancellation confirmation email. Please reverse this charge."
+  },
+  {
+    "id": "T006",
+    "label": "Webhook Not Firing",
+    "text": "Our webhook endpoint isn't receiving any events even though I configured it correctly. I've verified the URL is correct and returns 200. The webhook log in the dashboard shows no recent deliveries. This is blocking our production workflow."
+  },
+  {
+    "id": "T007",
+    "label": "Slow Dashboard Performance",
+    "text": "The dashboard has been extremely slow for our team for the past 2 days. Pages take 15-20 seconds to load. This is really impacting our productivity. Is there an ongoing issue?"
+  },
+  {
+    "id": "T008",
+    "label": "Lost 2FA Device",
+    "text": "I lost my phone and can't access my authenticator app. I can't log into my account. I have my backup codes but they don't seem to be working. Please help."
+  },
+  {
+    "id": "T009",
+    "label": "Request Invoice Copy",
+    "text": "Could you send me a copy of my invoice from March 2025? I need it for expense reporting. My account email is shown above."
+  },
+  {
+    "id": "T010",
+    "label": "Integration Setup Question",
+    "text": "Hi! I'm trying to connect your platform to HubSpot and I'm not sure where to find the API key I need to enter in the HubSpot integration page. Where can I find it?"
+  },
+  {
+    "id": "T011",
+    "label": "Data Export Request",
+    "text": "We need to export all our data in JSON format for an internal audit. Our dataset is large — about 50,000 records. How do we do this and how long will it take?"
+  },
+  {
+    "id": "T012",
+    "label": "Account Ownership Transfer",
+    "text": "Our original account owner left the company and we need to transfer ownership to me. I'm currently an Admin on the account. How do we handle this since the original owner is no longer reachable?"
+  },
+  {
+    "id": "T013",
+    "label": "Feature Request",
+    "text": "It would be great if you could add a dark mode to the dashboard. A lot of our team works late and the bright white interface is really harsh on the eyes. Is this on your roadmap?"
+  },
+  {
+    "id": "T014",
+    "label": "GDPR Deletion Request",
+    "text": "I would like to request deletion of all my personal data from your systems in accordance with GDPR Article 17. Please confirm the deletion process and timeline."
+  },
+  {
+    "id": "T015",
+    "label": "Payment Failed - Urgent",
+    "text": "My credit card expired and your system suspended our account. I've updated the payment method but the account is still showing as suspended. We have a client demo in 2 hours and need this fixed urgently."
+  }
+]
